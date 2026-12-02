@@ -1,0 +1,137 @@
+{
+  "data_version": "d3-8",
+  "models": {
+    "DT": {
+      "holdout": {
+        "combo_id": "DT-24",
+        "params": {
+          "max_depth": 16,
+          "min_samples_leaf": 20,
+          "max_features": 0.5
+        },
+        "val_f1": 0.6737588652482269,
+        "test_f1": 0.6724137931034483
+      },
+      "repeated_holdout": {
+        "combo_id": "DT-22",
+        "params": {
+          "max_depth": 16,
+          "min_samples_leaf": 20,
+          "max_features": "None"
+        },
+        "val_f1": 0.6553429000124096,
+        "test_f1": 0.655979572313267
+      },
+      "cv3": {
+        "combo_id": "DT-24",
+        "params": {
+          "max_depth": 16,
+          "min_samples_leaf": 20,
+          "max_features": 0.5
+        },
+        "val_f1": 0.653375347784074,
+        "test_f1": 0.6581050036621746
+      },
+      "holdout_train_score": {
+        "combo_id": "DT-19",
+        "params": {
+          "max_depth": 16,
+          "min_samples_leaf": 1,
+          "max_features": "None"
+        },
+        "train_f1": 0.7985948477751756,
+        "val_f1": 0.646250490773459,
+        "test_f1": 0.6687251874724305,
+        "n_tied_at_max_train_f1": 1
+      }
+    },
+    "k-NN": {
+      "holdout": {
+        "combo_id": "KNN-13",
+        "params": {
+          "n_neighbors": 45,
+          "metric": "euclidean",
+          "weights": "uniform"
+        },
+        "val_f1": 0.6874251497005988,
+        "test_f1": 0.6790067720090294
+      },
+      "repeated_holdout": {
+        "combo_id": "KNN-13",
+        "params": {
+          "n_neighbors": 45,
+          "metric": "euclidean",
+          "weights": "uniform"
+        },
+        "val_f1": 0.673509336710049,
+        "test_f1": 0.6740995302001775
+      },
+      "cv3": {
+        "combo_id": "KNN-13",
+        "params": {
+          "n_neighbors": 45,
+          "metric": "euclidean",
+          "weights": "uniform"
+        },
+        "val_f1": 0.6744993731409247,
+        "test_f1": 0.671699972504555
+      },
+      "holdout_train_score": {
+        "combo_id": "KNN-12",
+        "params": {
+          "n_neighbors": 15,
+          "metric": "cosine",
+          "weights": "distance"
+        },
+        "train_f1": 0.931771992644924,
+        "val_f1": 0.6536813400857031,
+        "test_f1": 0.6702222222222223,
+        "n_tied_at_max_train_f1": 1
+      }
+    },
+    "RF": {
+      "holdout": {
+        "combo_id": "RF-15",
+        "params": {
+          "n_estimators": 100,
+          "max_depth": 20,
+          "max_features": 0.3
+        },
+        "val_f1": 0.6727347952006619,
+        "test_f1": 0.6846011131725418
+      },
+      "repeated_holdout": {
+        "combo_id": "RF-15",
+        "params": {
+          "n_estimators": 100,
+          "max_depth": 20,
+          "max_features": 0.3
+        },
+        "val_f1": 0.6656356154132967,
+        "test_f1": 0.6773238258938981
+      },
+      "cv3": {
+        "combo_id": "RF-24",
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 20,
+          "max_features": 0.3
+        },
+        "val_f1": 0.6678418038103008,
+        "test_f1": 0.6720553429936048
+      },
+      "holdout_train_score": {
+        "combo_id": "RF-18",
+        "params": {
+          "n_estimators": 100,
+          "max_depth": "None",
+          "max_features": 0.3
+        },
+        "train_f1": 0.9330551868006828,
+        "val_f1": 0.6544,
+        "test_f1": 0.6712079927338783,
+        "n_tied_at_max_train_f1": 1
+      }
+    }
+  }
+}

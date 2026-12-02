@@ -1,0 +1,15 @@
+attribute,split,n_categories,top_category,top_share_pct,unknown_pct,missing
+workclass,train,9,Private,69.61667933543274,5.671987548412784,0
+workclass,test,8,Private,70.0369155045119,5.496308449548811,0
+marital-status,train,7,Married-civ-spouse,46.023529411764706,0.0,2
+marital-status,test,7,Married-civ-spouse,45.95814526056627,0.0,2
+occupation,train,15,Prof-specialty,12.748398306004995,5.697325080537156,0
+occupation,test,15,Craft-repair,12.838392124692371,5.475799835931091,0
+relationship,train,6,Husband,40.543671046440075,0.0,0
+relationship,test,6,Husband,40.43076923076923,0.0,1
+race,train,5,White,85.33680819488183,0.0,0
+race,test,5,White,85.99261689909761,0.0,0
+sex,train,2,Male,66.85490877497828,0.0,3
+sex,test,2,Male,67.30926989335521,0.0,0
+native-country,train,42,United-States,89.53559923263474,1.8206826655083794,0
+native-country,test,41,United-States,89.99179655455292,1.620180475799836,0

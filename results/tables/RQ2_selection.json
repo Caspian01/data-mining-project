@@ -1,0 +1,14 @@
+{
+  "version": "d3-8",
+  "method": "kmeans",
+  "n_bins": 8,
+  "criterion": "highest mean 3-fold CV F1 (DT and k-NN) on the training data",
+  "best_version_per_classifier_cv": {
+    "DT": "d0",
+    "k-NN": "d3-8"
+  },
+  "best_version_per_classifier_test": {
+    "DT": "d0",
+    "k-NN": "d3-3"
+  }
+}

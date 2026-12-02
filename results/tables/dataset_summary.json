@@ -1,0 +1,50 @@
+{
+  "raw_rows": 32527,
+  "raw_columns": 15,
+  "exact_duplicates": 24,
+  "rows_with_missing": 2408,
+  "rows_after_dedup": 32503,
+  "train_rows": 27627,
+  "test_rows": 4876,
+  "train_positive_rate": 0.24088753755384226,
+  "test_positive_rate": 0.24097621000820343,
+  "train_positive": 6655,
+  "train_negative": 20972,
+  "test_positive": 1175,
+  "test_negative": 3701,
+  "n_features_model_input": 13,
+  "categories_in_one_split_only": {
+    "workclass": {
+      "train_only": [
+        "Never-worked"
+      ],
+      "test_only": []
+    },
+    "marital-status": {
+      "train_only": [],
+      "test_only": []
+    },
+    "occupation": {
+      "train_only": [],
+      "test_only": []
+    },
+    "relationship": {
+      "train_only": [],
+      "test_only": []
+    },
+    "race": {
+      "train_only": [],
+      "test_only": []
+    },
+    "sex": {
+      "train_only": [],
+      "test_only": []
+    },
+    "native-country": {
+      "train_only": [
+        "Holand-Netherlands"
+      ],
+      "test_only": []
+    }
+  }
+}
